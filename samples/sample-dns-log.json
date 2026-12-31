@@ -1,0 +1,719 @@
+{
+  "label": "Synthetic sample data. Documentation IP ranges and example domains only. No real DNS logs.",
+  "records": [
+    {
+      "client": "192.0.2.44",
+      "query": "a6hzjcihoijcdio42nfhbzvmnvzxpnn2ddlwinjybf4nn3xmvo6c.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "qvsvz6ungtlsflmbxgzstmh5mv4zdhrghmmvkj6d7rx7ch7i7bq7.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "6wpagys4lcihdnmtl5zom5t5uixhwmsykch3njpytn3tprcc6rqm.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "3xnzc4ympnuwtxhnep674rl2ce6jt6aaryrstptzopjugmbx7t6q.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "tyzno2dppd2urgdup73jdtuc2o4jeb764r66avpkf5wdzuym2od4.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "c24ziu3pqf5ditmiy5orvv2ur42veloqkhgtr43mfgv76wj36jdq.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "uutduholqity4uqekjj6j35ll5iwy7m6va7xmi6tkng57wieskeg.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "bdwlpex22tdtzgegzkskcwejzsgupp6w23kqapnbjgrm7ow5ks5x.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "orwr5vym32cb5v62f57bapdzszrf4pk4pzl7oirvcqrgbzzc5g4h.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "5ytkevxksxrihjqeen7ct4nqgdydccmjqh4ffeeiuysuhxdk37o6.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "obdwpojd5jhzxfq6vszwgydjxajph7imwmvbqrzysxnumf3uqjp5.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "ectwvqqw3an4uetuxzazcaftn2363ulgdofmyf37rkgp3w2drqlb.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "ugvzjxmsb3k4ksm5e5c5vtlq2giubm6adx7bts6ixgopby6prvry.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "jt7uiw7mpwssqqdrroelnw7d4dhnaw3dyyl65qs7wijsiip5ayyr.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "fwd75ewt5ripw2asdzdwmlo2l4p5oocg2plgy6i6ltqbrwndyb47.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "yx7kfiuldy4ejnyfplygyawefwh4k7bmyi4q2ccb5wwqd2fsalr3.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "bdv2sxivura2at346yhpphonywf55cju55rxj3njbqr4bwbug64i.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "tpehngbw77cmp4a36hbla2jaikxlnv5vz3l3twf5zbbnx76qicwb.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "puxmiyaq63uqveafia5pgl3tipk72ovumdt4dzbtjmjmabspvicl.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "73eik62himwcbb6x6atoiehaq3dki36m3vuu7i3563ljj2xp2tfc.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "hk6rhq73yvtlozxseh7kulvjm3h47aad46zt7fhe6iemvamk46bh.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "bceuk5f62ebvrrlvw4gmidhzsupznamjj3f3paxq5yjvq3wacrs4.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "lfo3ym2n5j3lmw7ewybhj6rnmsxsu27lnvery6hdtjm64nrxexvy.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "3b5esz5s2ycr4ci6vsbcbldcoecyclqptldosgzopvwv45z47pqw.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "vok5oeto5ukqsdu4pf55arclbh473jyri24q3oja3etdahtciif5.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "sryyq7oe2qixdptqwbk2jd7haiumji6uo6662vwn3vwfsflpkn5x.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "4g7eierjgkn5g2pbaewpuahw5spborcr7v7zpeqjbwthvz2zftbw.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "kqfhowem7r3w5dnvibqrjk2xgcuqrqmdjledyiafwzpwh7c6kmvx.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "evmzev54fhuo3mez7ozdhn6ifig7iiogmck6bzspuozdt6a7i6py.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "es3oi7tfvretvayuaclw2jvwa7o3u2zurkpt2tt42kuw5p5gkr7r.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "7jti4fmxbx3sfsgcwap6clxfdbva22gpz3av5khxeiqijklofubi.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "exlkhv5qyozmu4tvwlvzmsiamjtlfuk6kmi3br5ooerxdqsqh4l3.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "vm52huw3kbh2rfa5afp7spgy6tuxytxh7kzw45lqjzscvjxqzdux.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "3ehhwoh2n4rmvf57exqud3p6snsyqnacuyb3duutnh4fdnt36pwh.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "eadjs6xsdrbitfxvt4leetfp72xihibtuqh4p4vk7kpavcvl4sal.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "cjoznwu4p7vp4ueyqfidcm4oih24hdtpvil6psr7w4r2emg6pngg.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "myfsezlu4rum4xpjiodmzzi2oz7s5ithrbn5oafgl7fqt6wd6vss.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "qkkggrocl5p5inyg523umexqwirvc5a7iewgutcogbli7n5t55ej.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "tjrkuxdr3qcfufx6ey5y5acs6xsdcmup53pdellalou7yel4eu37.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "mscbjyhwkqsjg7w236grqlrpse7myxegw2yx73yidyy5rxly7p5w.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "muzf3r3spld2c2ztzf636g76bjfysnma7hpv3wknbsafnhzsruoa.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "6c4a56jqe5f6ixnd4qvaqhvlqkbmincimuqayzcwhnl5amqqw6ym.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "sx5ygrbug2wxnzxxebzzyhduk67bethfuz6eu55ydlmzy6jkpgkw.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "ns5ruff3w74wlx3mfnmwmtw2fct7mvvrbb5oouz6azwmp6jflemh.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "ia5gwdjfsq5di6nx6u746cuzdom4n6hxlsuvectypkbf7xqy2rre.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "3jldaozgko6m4ldks2azvptgjglvwztgnuhzwfuyjthqy5rsudro.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "mz46jbheedpasjgafmqd62ruxm6a4cday4yatlq3bdpmdauzzig6.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "vxtvsb3pymotwxte2p6oppyot6k7nto3oayq3k2yoypkjn6qyn2t.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "36evt4xaci2cgwumgq2lpvpaf53zgcyphu2xb5qa5ntf2dexrrmq.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "4xfbf6detodewby6jm3e3d6uvroc77scslwewb62tflov2o3nslr.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "bwf6r7vm42ja4xs55ntt5kr3e4jfkf6grh7r5cn4fnyjx2iadg7m.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "3qv3pre4f5xraj24t4fghrqk43afpf6bty3jt6jx22yvx4akgo56.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "cc5rc7xtj45uu62uasavpz5c63ohusdl7at4ac4vbtdwvfepvuio.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "53s3copaqxe7o6ugyrfzmpmjxj23wodxumns5mqokwi6kabu7law.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "6e5ctyms6iuzlejfmihzhnoyhtpozdgr7wuf63yu342hc5cpqhas.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "ohyejun67wpp63ishkjk5vyu6hruw6odeip5z74uo2z3pyz6c36q.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "2ixnntpocewnyueyx2tvybc5wnbq4subfw5dctuwypcwsckkunfj.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "4ogz6jx624bi4itz4lkyxhrqh5ub2c3djutxj32lwgvofi54a3ek.tunnel.example.net",
+      "qtype": "NULL",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "gxa6of7asj6xjgka5jraxudpsw6hnxkjssns2252iik27tvcbcv5.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.44",
+      "query": "hgmkqgiglvn3tedqfobvczfjwaw2ziydezmzks2zhqc7fdgivncq.tunnel.example.net",
+      "qtype": "TXT",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.10",
+      "query": "www.example.com",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.10",
+      "query": "mail.example.com",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.10",
+      "query": "docs.example.com",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.10",
+      "query": "www.example.com",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "utmmtx3dknarccx44qpjxfpfshxsug23szhvu4vv.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "vvittesm6qaqspkdvja35coxuat6ipschqkv6au5.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "5uaeeyvareu5z66gmcli7cl2p4zv4mofrdlz4thb.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "6puds57jpl5qmc2fhnedl3h5wivqv52xtr7qswae.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "6bdtgblhkwf2qmumw3flwwuja3lugk5dzjt64vu3.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "yrtqvmbn7yfvks66rccdxiotzy6j3sfvvxeykj76.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "bgmfcsoa7gfm2ay76xckqrstvrkrzvysiugzk2zb.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "3prdaapux6pl54xnyld3d72kvtriqfuszddee7fy.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "upa56hv5eiqo6wtoihuhdb5knivcymdl24aaibpt.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "ulbq74ydy43o4astxencz7eej6ppqztxe2pseflc.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "h4s57cte5ibebktwkhzalmnq72rlo6eabffu5jun.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "gaymxamqoajut7p4z6nequqimtkrkjjxl37tnpkk.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "oxwxmgu2wraworvwggi4tqx2iakgwie27chrjjgj.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "pedzggj4ktac4xrqro6yx52drjo6f5uwnpsw7xco.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "suj6774keknji6rtpfh7wfkkmxccpoqxjapx7iii.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "ngpxxdvoxb4jkicyljwepvnwgvm3tjlojdvaxysk.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "wneqjqk5dh6wwfpdsyflhzao6m5ta6eqi64hij6t.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "cm64dsfjqhvs43hlozyx5g762vym5gbhmlgzn6ei.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "7mj5on34rtsv7tzrmq4sq2t5477ohjr52y74rolz.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "rdtspo75teru4tjucr4i432w2kmljl7cdtxkrd56.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "sgmxaspld52vun4gyh7ibjynvqbonbu5rgaeww6l.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "iyrlo4s66n272i7p52nuhjvaa5cvgrdqrxzifilj.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "q7yn4njpmxgbys2wbou2ee6g3d5ml3gme4nd4dzw.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "yu6bpyru4e4ym2gqemeac4z5ocplgguei6zqwu4t.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "7mi2safp5hztnksv3r33fbljr4267c5x66nbbalt.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "sgd7b7zdr2pycp7t2mhgngo6etr5qeuwhw6bamdn.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "vid6eqaxrcyp7r2vaho7oxjtl4vwkqq7ei35waqj.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "cphzoaylklncp2wxuwlir6dhwm3pvduh3kwwsyr4.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "othfodmheouvzorijb33nfnl2zgnddelee3jdneo.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "smpt6a2jp2nlicrc4a7rcxmtxg2wm5vd3grbfzdp.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "vhnx7z6kah4n6echn6z7qlhxrlyazrw57yikdvz3.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "j5d4v3avx34tirjglgmktdean4i3oy36n7zczosk.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "ckjx6cjfcficddrxv3dw7x4unpkq6g3kddpjtfpo.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "y5jpvqxaqjwtph7edtgfp2jww7m5hk3xg4his36l.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "g2352jup7scvgar3kql65jrtax3h6ebmwpqdt2ah.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "42bwf2apj65kce74imwlyxaf75mqvjayjan5l2cx.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "vdmh7gz22qdrktoc5oykky3s6bqx7iocxsgfuegw.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "3wb3zkgoryjchf2j545o2fzpzac5qbgmwtzvf32o.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "xesa3c5lx2yfvysmud3fmiqvmu5coipskpwvndkz.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "7pq7ond2mudgzvj4l66gzkvpcks2h737vl7hhqkl.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "ihb3vsthhbn2apkvv6h7pfbmlr2y7nieyxqurbku.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "yofdsthi4dkd2jcd7cgu3ai65x7bnharn6gfxn54.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "yutgmkj2vouyo4imkc5gqbbxklp4wrexwmywvvgb.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "vynq4w57fon4wfcd3bbypya226xxjnnjaer7dvml.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "ckhneioi5fx3xatp4hgt7zyumomzkzwjok5xrij6.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "e7dwdhxzxtemggriz2ns7y2vzzroites6fcdyuhx.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "pgwh3ytzlokyocr3l4jdetwgaeqvvddjatycadnz.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "cyfjbwr7eae3kpsmm52rjetz7sa2vciqiloes6fx.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "auo35puvn57d24jig7lgurl4tqxq7bhzuongyv5i.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "ypvq54t2di4skdikebim37sfbxhvreeqootckulh.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "2k57qloxajayplf3s5rawowh7hnpy2c6lp6dzy4f.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "ar5cnupb236dntmegvx5ftjwa24yjljdq7w3ryu3.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "rcyjjfqcjshj3gptgsdge3btpocdug4sqxrpb7sf.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "ofglv6ngrdoz7hmhus5dfdlawfugtzsj4uy5wn6c.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    },
+    {
+      "client": "192.0.2.20",
+      "query": "64e5442ek44ozq2qeu3g7qm2pkub7sj6efbkwnrj.telemetry-vendor.example",
+      "qtype": "A",
+      "rcode": "NOERROR"
+    }
+  ]
+}
